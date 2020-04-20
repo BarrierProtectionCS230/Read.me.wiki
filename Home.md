@@ -8,7 +8,11 @@ Purpose:
 
 Values:
 
+Identity theft, stolen credit card information, lost passwords, and stolen information are a huge problem in the modern world, as more and more people turn to the use of electronics. Without proper security, everyone is vulnerable to a personal loss of sensitive or private data. Our value lies in that; we want to minimize damages on both a personal level and on a larger scale.
+
 Mission:
+
+
 
 
 
