@@ -4,6 +4,12 @@ Barrier protection aims to provide a suite of security software, ranging from an
 
 We were thinking what can our company do to really benefit consumers and we were thinking such as companies like avast where they have such a great package but at an expansive rise but our’s would be cheaper because nobody should pay at an expensive price to feel secure. The idea came from both computer-oriented classes and personal experiences with malware-infected computers and stolen credit card information. 
 
+Purpose:
+
+Values:
+
+Mission:
+
 
 
 
