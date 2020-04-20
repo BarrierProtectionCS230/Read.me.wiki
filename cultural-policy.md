@@ -13,3 +13,5 @@ What do we love? What do we fear?
 
 * Fear:
 * 1. Competition 
+
+Summary: Summarize is 6 words or less your cultural policy (inquisitive, humane, fair, inclusive and open)
