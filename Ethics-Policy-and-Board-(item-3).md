@@ -1,10 +1,12 @@
-Core Items (Ethics Policy):
+
+# Ethics Policy 
 
 
-
-
-
-
+* The company will not misuse our customer’s information everything given will be confidential 
+* We will not harm our clients in any shape or form 
+* We will heavily secure our client’s personal information from invaders 
+* We will treat our customers like family, of course, anything can happen within not being able to pay on time with payments, just let us know and we can for sure set up a payment plan for you. 
+## Board Members
 
 Robert Herjavec: 
 
