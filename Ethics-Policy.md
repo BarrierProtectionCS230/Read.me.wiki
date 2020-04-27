@@ -1,15 +1,27 @@
 Core Items (Ethics Policy):
 
+
+
+
+
+
+
 Robert Herjavec: 
+
+![](https://pbs.twimg.com/profile_images/608643660876423170/DgxUW3eZ_400x400.jpg)
 
 Robert Herjavec has manufactured and sold a few IT organizations. In 2003 Robert established Herjavec Group, and it immediately became one of North America's quickest developing innovation organizations. Herjavec Group is a worldwide innovator in data security, working over the US, Joined Realm, and Canada; spend significant time in overseeing security administrations, warning administrations, character, and occurrence reaction for big business level associations. Robert's capacity to decipher industry slants and comprehend undertaking business security requests has helped him accomplish the profile of a worldwide cybersecurity master. He has filled in as a Cybersecurity Consultant for the Legislature of Canada, took part in the White House Summit on Cybersecurity, and is an individual from the US Office of Business Team for Cybersecurity.
 
 Steve Ballmer:
 
+https://www.biography.com/.image/t_share/MTY2MzU3Nzk2OTM2MjMwNTkx/elon_musk_royal_society.jpg
+
+
 Ballmer moved on from Harvard College in 1977 with four-year certifications in arithmetic and financial aspects. In the wake of laboring for a long time at purchaser items organization Procter and Bet as an item supervisor, he went to the Stanford College Graduate Institute of Business. In 1998 Ballmer became a leader of Microsoft, and after two years he turned into the organization's Chief, after Under Ballmer's authority, Microsoft expanded its concentration through new items, for example, the electronic game reassure framework Xbox, first released in 2001, and the Zune group of versatile media players presented in 2006.
 
 
 Elon Musk:
+
 
 He attended college at Queen’s University in Kingston, Ontario. Then transferred to the University of Pennsylvania; completed a BS in Economics and a BA with a major in physics. He also founded SpaceX9 and is Tesla’s CEO. Under his supervision, SpaceX became the first commercial vehicle to deliver a load of supplies to the International Space Station. Also, Elon Musk is an engineer and a tech entrepreneur, which under his guidance can really be a great mentor for this company. 
 
