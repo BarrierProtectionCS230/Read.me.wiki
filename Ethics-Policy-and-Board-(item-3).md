@@ -14,6 +14,8 @@ Robert Herjavec:
 
 Robert Herjavec has manufactured and sold a few IT organizations. In 2003 Robert established Herjavec Group, and it immediately became one of North America's quickest developing innovation organizations. Herjavec Group is a worldwide innovator in data security, working over the US, Joined Realm, and Canada; spend significant time in overseeing security administrations, warning administrations, character, and occurrence reaction for big business level associations. Robert's capacity to decipher industry slants and comprehend undertaking business security requests has helped him accomplish the profile of a worldwide cybersecurity master. He has filled in as a Cybersecurity Consultant for the Legislature of Canada, took part in the White House Summit on Cybersecurity, and is an individual from the US Office of Business Team for Cybersecurity.
 
+* We chose Herjavec to be a member of our board because we feel like he can spread our business beyond by getting the word out of our product, also he has a great experience in this field which is beneficial because we can always progress as a business and bring in many cool tools later on throughout the years.  
+
 Steve Ballmer:
 
 ![](https://b-i.forbesimg.com/richkarlgaard/files/2013/06/300px-Steve_Ballmer_at_CES_2010_cropped1.jpg)
