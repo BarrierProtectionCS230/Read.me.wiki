@@ -47,10 +47,10 @@ First Semester at CSUEB, plans on working at a big tech company hopefully google
 
 Key milestones and checkpoints
 
-Secure passwords
-Prevents leaks 
-Being able to trace back where the incident happens 
-Monitor illegal purchases 
+* Secure passwords
+* Prevents leaks 
+* Being able to trace back where the incident happens 
+* Monitor illegal purchases 
 
 **How are we different?**
 ***
