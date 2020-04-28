@@ -40,8 +40,7 @@ There are many out there who do not know how to properly protect their data, and
 
 
 Habib Ikharo:
-
-First Semester at CSUEB, plans on working at big tech companies hopefully google or apple. He has a great experience with coding languages such as script, c++, c, and java. He also has a great touch up with building apps and hopefully land a career in the IT field. 
+First Semester at CSUEB, plans on working at a big tech company hopefully google or apple. He has a great experience with coding languages such as script, c++, c, and java. He also has a great touch up with building apps and hopefully land a career in the IT field. 
 
 **Strategy**
 ***
