@@ -6,7 +6,7 @@
 ***
 
 
-Barrier protection aims to provide a suite of security software, ranging from anti-virus software, secured VPN services, password management software, and credit card monitoring. Security is something not often thought about beforehand, as a preventative measure, and instead becomes something done in reaction to an stimuli. In that case, it may already be too late to undo some of the damages wrought from such an event. It is because of that that our goal is to provide top-tier security services at an affordable cost. In an increasingly digital world, we aim to protect your privacy, and what’s important to you. We place a key emphasis on ease of use for the end user, because the best type of protection is one that stops a problem before it even begins.
+Barrier protection aims to provide a suite of security software, ranging from anti-virus software, secured VPN services, password management software, and credit card monitoring. Security is something not often thought about beforehand, as a preventative measure, and instead becomes something done in reaction to stimuli. In that case, it may already be too late to undo some of the damages wrought from such an event. It is because of that that our goal is to provide top-tier security services at an affordable cost. In an increasingly digital world, we aim to protect your privacy, and what’s important to you. We place a key emphasis on ease of use for the end-user, because the best type of protection is one that stops a problem before it even begins.
 
 ### **Where did your idea come from?**
 ***
@@ -17,17 +17,19 @@ We were thinking what can our company do to really benefit consumers and we were
 #### **What is the purpose, values, and mission?**
 ***
 
-A purpose is the why your organization has begun a journey, guided by the deeply-held :
-values and beliefs that inspire it to make a difference. :
+This was the company we came up with because everyone is in need of security online. As technology advances so do the need for protection online from people attempting to gain access to your banking information and may other things. 
+
+We want to make a difference in this area because we want people to be able to access their personal information anywhere they go without fearing that their information is compromised. Most other software that is similar to this is annoying to set up or sometimes they are not working at the time you need them to. Our goal is to make a seamless program that just works in the background and requires little to no setup or maintenance. 
 
 
-Your mission follows the path your organization sets to arrive at its destination :
-      
+Our main missions are to protect the general public. There are already thousands of people who are ahead of the curve and already using products like ours. But we are setting out to allow the general public to use our product and make it mainstream. Making something mainstream will give the presence that will deter more and more people from trying to steal people’s information online.   
+     
 **What compelling value will you offer to society?**
 ***
 
+Security is one of the most valuable assets you can have. If you get saved from getting your information stolen even once while using our product that will be worth it. The average money spent on a stolen credit card is about $450. If you are saved just once by losing that money our product will have been well worth it. 
 
-Identity theft, stolen credit card information, lost passwords, and stolen information are a huge problem in the modern world, as more and more people turn to the use of electronics. Without proper security, everyone is vulnerable to a personal loss of sensitive or private data. Our value lies in that; we want to minimize damages on both a personal level and on a larger scale.
+Identity theft, stolen credit card information, lost passwords, and stolen information is a huge problem in the modern world, as more and more people turn to the use of electronics. Without proper security, everyone is vulnerable to a personal loss of sensitive or private data. Our value lies in that; we want to minimize damages on both a personal level and on a larger scale.
 
 **External opportunities that exist**
 ***
@@ -45,12 +47,15 @@ First Semester at CSUEB, plans on working at a big tech company hopefully google
 **Strategy**
 ***
 
-Key milestones and checkpoints
+Key milestones and checkpoints:
 
 * Secure passwords
 * Prevents leaks 
 * Being able to trace back where the incident happens 
 * Monitor illegal purchases 
+* Monitor legitimate purchases
+* Generator for extremely complex passwords
+* Create complex VPNs that have multiple steps
 
 **How are we different?**
 ***
