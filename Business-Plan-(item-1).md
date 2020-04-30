@@ -41,13 +41,17 @@ Many people out there do not know how to properly protect their data, instead tr
 
 
 Habib Ikharo:
-First Semester at CSUEB, plans on working at a big tech company hopefully google or apple. He has a great experience with coding languages such as script, c++, c, and java. He also has a great touch up with building apps and hopefully land a career in the IT field. 
+Habib is in his first semester at CSUEB, and plans on working at big tech companies, such as Google or Apple. Under his belt, Habib has experience with coding languages such as Script, C++, C, and Java. He also has experience with building apps and hopes to land a career in the IT field. 
+
 
 Kanver Bains:
-This is my first semester at CSUEB, I recently moved here from New Jersey. My plans are currently to find a job in the Silicon Valley area. I am experienced in coding Java, HTML, Objective-C, MIPS assembly language, and Swift. I have built a couple apps in the past that were on the Apple App Store. I see myself coding an app for any future employers. 
+Kanver is in his first semester at CSUEB, having recently moved to the Bay Area from New Jersey. In his plans currently is to find a job in the Silicon Valley area, as he has experienced in coding with Java, HTML, Objective-C, MIPS assembly language, and Swift. Kanver has built multiple apps in the past that were on the Apple App Store, and can see himself coding an app for any future employers. 
 
 Erick Solorzano:
-Second semester at CSUEB. Has experience in designing websites. Plans to get a degree in computer science and start out working for a smaller start-up company in IT or coding to gain more experience and eventually move on to working for a bigger corporation. Has experience in languages such as Python, C++, and Assembly. 
+Erick is in his second semester at CSUEB. He has experience in website design and development, and plans to get a degree in computer science. Erick desires to work for smaller start-up companies initially, in either IT or coding, to gain experience and to then eventually move on to bigger corporations. He has experience in coding, with languages such as Python, C++, and Assembly.
+
+Raza Syed:
+Raza is in his second semester at CSUEB, working towards a degree in Computer Science, after a switch from Accounting. He aims to take a job within the Bay Area, with his sights set on Google. Raza has some experience in C++, C, Java, and Python, and aims to further expand his technical experience, through Web Development and PERL scripting.
 
 **Strategy**
 ***
