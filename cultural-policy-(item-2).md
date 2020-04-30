@@ -1,10 +1,13 @@
 # Core Values
 
-Business Protection is here to satisfy our customers by any means necessary if they are having trouble of any sort we will try our hardest to fix it right on the spot. Our service will be provided 24/7 hence that our job is to monitor any suspension actions that will occur, in this field anything can happen at any time and day. We will also block any actions that are alerted to us on the spot as well if our customer does not respond to our notification. We would rather be safe than sorry. In this field, there should be no little mistakes than any. Your safety means a lot to us and we would do anything to satisfy that. We will want our customers to feel like we are very hands-on and fast by doing any means necessary. We would want our company to be such a loving and safe environment for our customers to be handled with such great care. They are our first priority in our business and would be treated such as. 
+Business Protection aims to satisfy our customers by any means necessary, ultimately being able to fix any sort of trouble on the spot. Our service will be 24/7, being able to monitor suspicious actions around the clock and suspend activity until proper activity verification protocols are completed. We believe it is better to be safe than it is to be sorry, and that in the security field, there should be as few mistakes as possible. We want our customers to know that they’re constantly being taken care of, and that our watchful eye is always there for their benefit. They are our number one priority, and we aim to please.
 
 ## Motivation
+Love:
+We love our customers and we pride ourselves in providing top-notch security to people of all walks of life. We desire to relieve our customers or any stress they may feel when it comes to their cyber protection.
 
-We love to really satisfy our customers, making them feel safe at home without being stressed that they are invaders out there trying to invade their privacy. Also more so on limiting frauds that are out there stealing credit cards or any personal information. We always want our community and neighborhood to be safe as possible and we feel like with this product we would be doing such as, nobody does want to feel unsafe in their own home, we want to fix that.
+Fear:
+Our greatest fear is failure and not protecting the interests of our customers; we fear not living up to their expectations. We would employ occasional surveys, asking how we've been doing, and where we could improve. We aim to constantly be growing, and to provide essentially tailor made protection for each individual customer, so everyone is able to get exactly what they want.
  
 ### Summary
 
