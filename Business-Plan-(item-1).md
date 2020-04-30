@@ -5,24 +5,32 @@
 ## **What are the goals?**
 ***
 
-
-Barrier protection aims to provide a suite of security software, ranging from anti-virus software, secured VPN services, password management software, and credit card monitoring. Security is something not often thought about beforehand, as a preventative measure, and instead becomes something done in reaction to stimuli. In that case, it may already be too late to undo some of the damages wrought from such an event. It is because of that that our goal is to provide top-tier security services at an affordable cost. In an increasingly digital world, we aim to protect your privacy, and what’s important to you. We place a key emphasis on ease of use for the end-user, because the best type of protection is one that stops a problem before it even begins.
+Barrier protection aims to provide a suite of security software, ranging from anti-virus software, secured VPN services, password management software, and credit card monitoring. Security is something not often thought about beforehand, as a preventative measure, and instead becomes something done in reaction to stimuli. In that case, it may already be too late to undo some of the damages wrought from such an event. It is because of that that our goal is to provide top-tier security services at an affordable cost. In an increasingly digital world, we aim to protect your privacy, and what’s important to you. We place a key emphasis on ease of use for the end-user because the best type of protection is one that stops a problem before it even begins.
 
 ### **Where did your idea come from?**
 ***
-
 
 We were thinking what can our company do to really benefit consumers and we were thinking such as companies like avast where they have such a great package but at an expansive rise but our’s would be cheaper because nobody should pay at an expensive price to feel secure  The idea came from both computer-oriented classes and personal experiences with malware-infected computers and stolen credit card information.
  
 #### **What is the purpose, values, and mission?**
 ***
 
+**Purpose:**
+***
+
 This was the company we came up with because everyone is in need of security online. As technology advances so do the need for protection online from people attempting to gain access to your banking information and may other things. 
+
+**Values:**
+***
+
 
 We want to make a difference in this area because we want people to be able to access their personal information anywhere they go without fearing that their information is compromised. Most other software that is similar to this is annoying to set up or sometimes they are not working at the time you need them to. Our goal is to make a seamless program that just works in the background and requires little to no setup or maintenance. 
 
+**Mission:**
+***
 
-Our main missions are to protect the general public. There are already thousands of people who are ahead of the curve and already using products like ours. But we are setting out to allow the general public to use our product and make it mainstream. Making something mainstream will give the presence that will deter more and more people from trying to steal people’s information online.   
+
+Our main mission is to protect the general public. There are already thousands of people who are ahead of the curve and already using products like ours. But we are setting out to allow the general public to use our product and make it mainstream. Making something mainstream will give the presence that will deter more and more people from trying to steal people’s information online.   
      
 **What compelling value will you offer to society?**
 ***
@@ -45,7 +53,7 @@ Habib Ikharo:
 First Semester at CSUEB, plans on working at a big tech company hopefully google or apple. He has a great experience with coding languages such as script, c++, c, and java. He also has a great touch up with building apps and hopefully land a career in the IT field. 
 
 Kanver Bains:
-This is my first semester at CSUEB, I recently moved here from New Jersey. My plans are currently to find a job in the Silicon Valley area. I am experienced in coding Java, HTML, Objective-C, MIPS assembly language, and Swift. I have built a couple apps in the past that were on the Apple App Store. I see myself coding an app for any future employers. 
+This is my first semester at CSUEB, I recently moved here from New Jersey. My plans are currently to find a job in the Silicon Valley area. I am experienced in coding Java, HTML, Objective-C, MIPS assembly language, and Swift. I have built a couple of apps in the past that were on the Apple App Store. I see myself coding an app for any future employers. 
 
 Erick Solorzano:
 Second semester at CSUEB. Has experience in designing websites. Plans to get a degree in computer science and start out working for a smaller start-up company in IT or coding to gain more experience and eventually move on to working for a bigger corporation. Has experience in languages such as Python, C++, and Assembly. 
