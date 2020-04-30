@@ -78,7 +78,8 @@ Competing software suites can sometimes become more of a hassle than they're wor
 * **S**etting out to protect what's important to **you**
 * **A**lways looking out for **you**, our business is protecting yours
 * **F**orging a bond, we are stronger together
-* **E**ease of use, security in simplicity
+* **E**ase of use, security in simplicity
+
  _S.A.F.E_
 
 
