@@ -44,6 +44,9 @@ There are many out there who do not know how to properly protect their data, and
 Habib Ikharo:
 First Semester at CSUEB, plans on working at a big tech company hopefully google or apple. He has a great experience with coding languages such as script, c++, c, and java. He also has a great touch up with building apps and hopefully land a career in the IT field. 
 
+Kanver Bains:
+This is my first semester at CSUEB, I recently moved here from New Jersey. My plans are currently to find a job in the Silicon Valley area. I am experienced in coding Java, HTML, Objective-C, MIPS assembly language, and Swift. I have built a couple apps in the past that were on the Apple App Store. I see myself coding an app for any future employers. 
+
 **Strategy**
 ***
 
