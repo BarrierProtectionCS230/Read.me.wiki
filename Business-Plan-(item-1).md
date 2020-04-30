@@ -21,7 +21,7 @@ Barrier Protection spurred from the belief that everyone who is online needs sec
 
 We want to make a difference in this area because we want people to be able to access their personal information anywhere they go without fearing that their information is compromised or at risk. Most other softwares that are similar to this are difficult or annoying to set up, or go so far as to not even work everytime. Our goal is to make a seamless program that runs behind the scenes, with a high-degree of self-sufficiency.
 
-Our main missions are to protect the general public. There are already thousands of people who are ahead of the curve and already using products like ours. But we are setting out to allow the general public to use our product and make it mainstream. Making something mainstream will give the presence that will deter more and more people from trying to steal people’s information online.   
+Our main mission is to provide the general public a low-cost, high-impact software security suite to protect their data. There are already thousands of people who are ahead of the curve and already using products similar to ours, but we are setting out to allow the general public to use our product with no hassle, and to make it mainstream with a large market cap. Making something mainstream will give the presence that will deter more and more people from trying to steal people’s information online.   
      
 **What compelling value will you offer to society?**
 ***
