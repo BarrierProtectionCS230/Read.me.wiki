@@ -33,8 +33,8 @@ Identity theft, stolen credit card information, lost passwords, and stolen infor
 **External opportunities that exist**
 ***
 
-Many people out there do not know how to properly protect their data, instead trusting it unto the institutions 
-There are many out there who do not know how to properly protect their data, and it is also really easy to have another link to pop up at any time, whenever a person is searching on the web. With our program, we can easily stop that from happening and if a scam is being brought up within any website, we will easily alert that person with a big warning sign giving them the information that we found and also ask them if they would like to continue on the sight with the following information provided to reassure them. 
+Many people out there do not know how to properly protect their data, instead trusting it unto the institutions they use. Our belief is that when it comes to security, there is no such thing as too many failsafes. For example, one of the most common reasons why data is compromised is a result of everyday web browsing, in which popups that are seemingly real end up extracting personal info. With our security suite, we aim to easily disrupt this kind of behavior, with warning signs explaining what is happening, in an effort to increase user awareness. We would also provide and automated guide for their originally intended site, providing a secure route to enter their information, similar to Google Autofill.
+
 
 **Our Team**
 ***
