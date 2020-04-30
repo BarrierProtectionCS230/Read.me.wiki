@@ -47,6 +47,9 @@ First Semester at CSUEB, plans on working at a big tech company hopefully google
 Kanver Bains:
 This is my first semester at CSUEB, I recently moved here from New Jersey. My plans are currently to find a job in the Silicon Valley area. I am experienced in coding Java, HTML, Objective-C, MIPS assembly language, and Swift. I have built a couple apps in the past that were on the Apple App Store. I see myself coding an app for any future employers. 
 
+Erick Solorzano:
+Second semester at CSUEB. Has experience in designing websites. Plans to get a degree in computer science and start out working for a smaller start-up company in IT or coding to gain more experience and eventually move on to working for a bigger corporation. Has experience in languages such as Python, C++, and Assembly. 
+
 **Strategy**
 ***
 
