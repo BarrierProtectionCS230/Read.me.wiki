@@ -75,12 +75,11 @@ Competing software suites can sometimes become more of a hassle than they're wor
 **Slogan**
 ***
 
-* **P**rotecting what’s important to you
-* **O**ur business is protecting yours
-* **S**tronger together
-* **S**ecurity in simplicity, we make it easy
-
- _P.O.S.S_
+* **S**etting out to protect what's important to **you**
+* **A**lways looking out for **you**, our business is protecting yours
+* **F**orging a bond, we are stronger together
+* **E**ease of use, security in simplicity
+ _S.A.F.E_
 
 
 
