@@ -33,7 +33,7 @@ Identity theft, stolen credit card information, lost passwords, and stolen infor
 **External opportunities that exist**
 ***
 
-Many people out there do not know how to properly protect their data, instead trusting it unto the institutions they use. Our belief is that when it comes to security, there is no such thing as too many failsafes. For example, one of the most common reasons why data is compromised is a result of everyday web browsing, in which popups that are seemingly real end up extracting personal info. With our security suite, we aim to easily disrupt this kind of behavior, with warning signs explaining what is happening, in an effort to increase user awareness. We would also provide and automated guide for their originally intended site, providing a secure route to enter their information, similar to Google Autofill.
+Many people out there do not know how to properly protect their data, instead trusting it unto the institutions they use. Our belief is that when it comes to security, there is no such thing as too many fail-safes. For example, one of the most common reasons why data is compromised is a result of everyday web browsing, in which popups that are seemingly real end up extracting personal info. With our security suite, we aim to easily disrupt this kind of behavior, with warning signs explaining what is happening, in an effort to increase user awareness. We would also provide an automated guide for their originally intended site, providing a secure route to enter their information, similar to Google Autofill.
 
 
 **Our Team**
@@ -45,7 +45,7 @@ Habib is in his first semester at CSUEB, and plans on working at big tech compan
 
 
 Kanver Bains:
-Kanver is in his first semester at CSUEB, having recently moved to the Bay Area from New Jersey. In his plans currently is to find a job in the Silicon Valley area, as he has experienced in coding with Java, HTML, Objective-C, MIPS assembly language, and Swift. Kanver has built multiple apps in the past that were on the Apple App Store, and can see himself coding an app for any future employers. 
+Kanver is in his first semester at CSUEB, having recently moved to the Bay Area from New Jersey. In his plans currently is to find a job in the Silicon Valley area, as he has experienced in coding with Java, HTML, Objective-C, MIPS assembly language, and Swift. Kanver has built multiple apps in the past that were on the Apple App Store and can see himself coding an app for any future employers. 
 
 Erick Solorzano:
 Erick is in his second semester at CSUEB. He has experience in website design and development, and plans to get a degree in computer science. Erick desires to work for smaller start-up companies initially, in either IT or coding, to gain experience and to then eventually move on to bigger corporations. He has experience in coding, with languages such as Python, C++, and Assembly.
