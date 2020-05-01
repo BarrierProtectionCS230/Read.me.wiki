@@ -3,19 +3,19 @@
 
 **Anti-virus Software:**
 
-Our antivirus software will get better and better as it goes on. We will ask for customer feedback. If they go and download something that is a virus and it is not in our database it will be added to our database in order to save future customers form downloading the same software and compromising their data. 
+Our antivirus software will only get better and better as time goes on. Customer feedback is a decisive tool in figuring out where our product stands. Our software will of course be constantly updated, always staying on top of threats; any viruses a customer may contract would be collected, analyzed, and assimilated into our protection suite.
 
 **Secured VPN Services:**
 
-We will experiment with VPN’s that have multiple steps. For example, your VPN might go from your current location then hop to 4-5 different locations before ending at the final checkpoint. Each step will be fully encrypted so it cannot be followed or traced back. This will enable it whenever you are on any wifi that is not in your own house. It will also monitor all the devices that are connected to your home wifi and determine which ones might be compromising your security
+We will experiment with VPN’s that have multiple steps. For example, your VPN might go from your current location then hop to 4-5 different locations before ending at the final checkpoint. Each step will be fully encrypted so it cannot be followed or traced back. This will enable it to work fully, whenever you are, on any Wi-Fi, even if that is not in your own home. It will also monitor all the devices that are connected to your home Wi-Fi and determine which ones might be compromising your security and most at-risk.
 
 **Password Management Software:**
 
-Will create complex passwords and store them in an encrypted form. They will all be stored in one place so you will only need to create and remember one complex password to access all your other passwords. If you are on a device like an iPhone you can also access the password list by using either FaceID or TouchID.
+A password generator to create complex passwords and store them in an encrypted form. They will all be stored in one place locally, and on the cloud, so you will only need to create and remember one complex password to access all your other passwords to a degree. If you are on a device like an iPhone you can also access the password list by using either FaceID or TouchID.
 
 **Credit Card Monitoring:**
 
-When it comes to credit card thefts, If you are purchasing on a different before any of you purchase anything we would send you a verification that will make you overlook any items just in case if you are not the person and we will give you the option to deny the purchase from the site and which we would automatically close the site. Also if you are not the person ordering and it is someone else. 
+When it comes to credit card thefts, in the event of a transaction being made on an unfamiliar device, we would first send you a verification to double-check the transaction and to verify authorization, otherwise giving youthe option to deny the transaction and to limit functionality until otherwise secured. 
 
 
 ## Priorities: 
