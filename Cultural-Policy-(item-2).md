@@ -4,7 +4,7 @@ Business Protection aims to satisfy our customers by any means necessary, ultima
 
 ## Motivation
 Love:
-We love our customers and we pride ourselves in providing top-notch security to people of all walks of life. We desire to relieve our customers or any stress they may feel when it comes to their cyber protection.
+We love our customers and we pride ourselves in providing top-notch security to people of all walks of life. We desire to relieve our customers of any stress they may feel when it comes to their cyber protection.
 
 Fear:
 Our greatest fear is failure and not protecting the interests of our customers; we fear not living up to their expectations. We would employ occasional surveys, asking how we've been doing, and where we could improve. We aim to constantly be growing, and to provide essentially tailor made protection for each individual customer, so everyone is able to get exactly what they want.
