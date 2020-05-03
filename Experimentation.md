@@ -15,7 +15,7 @@ A password generator to create complex passwords and store them in an encrypted 
 
 **Credit Card Monitoring:**
 
-When it comes to credit card thefts, in the event of a transaction being made on an unfamiliar device, we would first send you a verification to double-check the transaction and to verify authorization, otherwise giving youthe option to deny the transaction and to limit functionality until otherwise secured. 
+When it comes to credit card thefts, in the event of a transaction being made on an unfamiliar device, we would first send you a verification to double-check the transaction and to verify authorization, otherwise giving you the option to deny the transaction and to limit functionality until otherwise secured. 
 
 
 ## Priorities: 
