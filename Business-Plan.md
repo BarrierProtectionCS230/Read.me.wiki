@@ -5,7 +5,7 @@
 ## **What are the goals?**
 ***
 
-
+df
 Barrier protection aims to provide a suite of security software, ranging from anti-virus software, secured VPN services, password management software, and credit card monitoring. Security is something not often thought about beforehand, as a preventative measure, and instead becomes something done in reaction to stimuli. In that case, it may already be too late to undo some of the damages wrought from such an event. It is because of that that our goal is to provide top-tier security services at an affordable cost. In an increasingly digital world, we aim to protect your privacy, and what’s important to you. We place a key emphasis on ease of use for the end-user, because the best type of protection is one that stops a problem before it even begins.
 
 ### **Where did your idea come from?**
