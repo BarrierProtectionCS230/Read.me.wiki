@@ -1,7 +1,7 @@
 
 # Ethics Policy 
 
-
+dfdfd
 * Barrier will not misuse our customer’s information. We pride ourselves in confidentiality  
 * We will not harm our clients in any shape or form 
 * We will heavily secure our client’s personal information from invaders 
