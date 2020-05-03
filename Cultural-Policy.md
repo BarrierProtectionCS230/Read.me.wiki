@@ -1,6 +1,6 @@
 # Core Values
 
-Business Protection aims to satisfy our customers by any means necessary, ultimately being able to fix any sort of trouble on the spot. Our service will be 24/7, being able to monitor suspicious actions around the clock and suspend activity until proper activity verification protocols are completed. We believe it is better to be safe than it is to be sorry, and that in the security field, there should be as few mistakes as possible. We want our customers to know that they’re constantly being taken care of, and that our watchful eye is always there for their benefit. They are our number one priority, and we aim to please.
+Barrier Protection aims to satisfy our customers by any means necessary, ultimately being able to fix any sort of trouble on the spot. Our service will be 24/7, being able to monitor suspicious actions around the clock and suspend activity until proper activity verification protocols are completed. We believe it is better to be safe than it is to be sorry, and that in the security field, there should be as few mistakes as possible. We want our customers to know that they’re constantly being taken care of, and that our watchful eye is always there for their benefit. They are our number one priority, and we aim to please.
 
 ## Motivation
 Love:
